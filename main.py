@@ -5,8 +5,8 @@ from datetime import date
 db = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Muzammil@265",
-    database="library_db"
+    password="xxxxxxxxxxx",
+    database="xxxxxxxxxx"
 )
 
 cursor = db.cursor()
